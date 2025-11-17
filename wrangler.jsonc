@@ -1,0 +1,13 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "rtc-video-backend",
+  "main": "src/index.ts",
+  "compatibility_date": "2025-09-26",
+  "compatibility_flags": ["nodejs_compat"],
+  "kv_namespaces": [
+    {
+      "binding": "KV",
+      "id": "e93777bfdef64ac8bbed23121338c1ec",
+    },
+  ],
+}
